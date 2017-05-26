@@ -6,5 +6,5 @@ Kabukinai is a very fast CUDA-based optical point spread function simulator for 
 https://github.com/TESScience/kabukinai/wiki/System-Requirements
 ## Installation
 [From Source](https://github.com/TESScience/kabukinai/wiki/Installation-from-Source)
-## Basic Usage
-TODO
+## Usage
+[Basic Usage](https://github.com/TESScience/kabukinai/wiki/Basic-Usage)
