@@ -8,3 +8,5 @@ https://github.com/TESScience/kabukinai/wiki/System-Requirements
 [From Source](https://github.com/TESScience/kabukinai/wiki/Installation-from-Source)
 ## Usage
 [Basic Usage](https://github.com/TESScience/kabukinai/wiki/Basic-Usage)
+
+[Custom Point Spread Function](https://github.com/TESScience/kabukinai/wiki/Custom-Point-Spread-Function)
